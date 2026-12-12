@@ -48,7 +48,7 @@ local_business_type = ""
 org_name = ""
 
 # Description for social sharing and search engines. If undefined, superuser role is used in place.
-description = ""
+description = "Free video lessons, resource guides, and publications on searching for evidence, from medical and toxicology librarian and information specialist Carrie Price."
 
 ############################
 ## Site Features
@@ -88,7 +88,7 @@ show_related = {docs = true, page = false, post = true, project = true, publicat
 ############################
 
 # Enter contact details (optional). To hide a field, clear it to "".
-email = "carrieprice@protonmail.com"
+email = "carrieprice@pm.me"
 phone = ""
 
 # Address
@@ -115,7 +115,7 @@ contact_links = [
 
   {icon = "orcid", icon_pack = "fab", name = "ORCID", link = "https://orcid.org/0000-0003-4345-3547"},
   {icon = "github", icon_pack = "fab", name = "Github", link = "https://github.com/carrieprice78"},
-  {icon = "linkedin-in", icon_pack = "fab", name = "LinkedIn", link = "https://www.linkedin.com/in/carrie-price-73061132/"},
+  {icon = "linkedin-in", icon_pack = "fab", name = "LinkedIn", link = "https://www.linkedin.com/in/carrieprice78/"},
   # {icon = "telegram", icon_pack = "fab", name = "Telegram Me", link = "https://telegram.me/@Telegram"},
   ]
 

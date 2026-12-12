@@ -18,19 +18,19 @@ subtitle = ""
   icon = "search"
   icon_pack = "fas"
   name = "Evidence Synthesis"
-  description = ""
+  description = "Reproducible, documented, search strategies for systematic reviews, scoping reviews, and guidelines"
   
 [[feature]]
   icon = "file-alt"
   icon_pack = "fas"
   name = "Instruction"
-  description = ""
+  description = "Courses, workshops, and webinars and systematic review searching and research workflows for librarians and researchers"
 
   [[feature]]
   icon = "hashtag"
   icon_pack = "fas"
   name = "Social Media"
-  description = "" 
+  description = "Sharing searching and evidence synthesis tips through YouTube and Bluesky" 
 
  
 
