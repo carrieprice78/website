@@ -5,7 +5,7 @@
 title: Publications 
 draft: false  # Is this a draft? true/false
 toc: true  # Show table of contents? true/false
-date: 2022-06-28
+date: 2026-12-12
 
 
 ---
@@ -24,6 +24,9 @@ View my [ORCID](https://orcid.org/0000-0003-4345-3547).
 
 ## Articles <a name="articles"></a>
 
+Ratanawong, J. P., Sussman, J., Ganesan, V., Borofsky, M. S., Bakker, C., **Price, C.**, & Dahm, P. (2026). Ureteroscopic thulium versus holmium laser fragmentation for renal and ureteral stones in adults. _The Cochrane Database of Systematic Reviews, 12_(12), CD015675. https://doi.org/10.1002/14651858.CD015675.pub2
+
+**Price, C.**, & Rethlefsen, M. L. (2026). Librarians and information specialists: Partners in evidence-based toxicology and other disciplines. _Evidence-Based Toxicology_. https://doi.org/10.1080/2833373X.2026.2728359
 
 Pimenta, K., Edwards, J., Ray, M., Naser, A. M., **Price, C.**, Idassi, O., Strong, K., Were, W., Piel, F. B., Hankins, J. S., & Smeltzer, M. (2026). Contemporary global burden of sickle cell anaemia under-5 and under-20: A systematic review and meta-analysis. _British Journal of Haematology_. https://doi.org/10.1111/bjh.70501
 
