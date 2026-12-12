@@ -1,0 +1,32 @@
+$orange-line: #e65100;   // lines and borders
+$orange-text: #b34700;   // text and buttons, about 5.5 to 1 on white
+
+.navbar {
+  border-bottom: 3px solid $orange-line;
+}
+
+.section-heading h1,
+.docs-article-container h1 {
+  border-bottom: 3px solid $orange-line;
+  display: inline-block;
+  padding-bottom: 0.2em;
+}
+
+.docs-links .active {
+  border-left: 3px solid $orange-line;
+  padding-left: 0.5rem;
+}
+
+a:hover {
+  color: $orange-text;
+}
+
+.btn-primary {
+  background-color: $orange-text;
+  border-color: $orange-text;
+  color: #fff;
+}
+.btn-primary:hover {
+  background-color: #8f3a00;
+  border-color: #8f3a00;
+}

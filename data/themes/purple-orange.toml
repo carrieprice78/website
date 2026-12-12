@@ -1,0 +1,15 @@
+name = "Purple Orange"
+light = true
+
+# Primary (links, buttons)
+primary = "#5e35b1"
+
+# Menu bar
+menu_primary = "#4527a0"
+menu_text = "#fff"
+menu_text_active = "#b34700"
+menu_title = "#fff"
+
+# Home sections
+home_section_odd = "rgb(255, 255, 255)"
+home_section_even = "rgb(247, 244, 251)"
