@@ -30,3 +30,14 @@ a:hover {
   background-color: #8f3a00;
   border-color: #8f3a00;
 }
+
+.section-heading p {
+  color: #595959;
+}
+
+// Orange underline under "About Me" to match the other headings
+.wg-about h1 {
+  border-bottom: 3px solid $orange-line;
+  display: inline-block;
+  padding-bottom: 0.2em;
+}

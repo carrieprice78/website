@@ -53,7 +53,7 @@ subtitle = ""
 
 I'm a librarian and information specialist who specializes in searching for evidence, mostly for systematic reviews, in medicine and toxicology. My professional passion is systematic review searching, and I care a lot about making searches comprehensive, transparent, and reproducible.
 
-I share my experience through instruction, webinars, and a YouTube channel. On this site you'll find my video lessons, resource guides, publications, and a few search tools I've built, all free to use.
+I share my experience through instruction, webinars, and a YouTube channel. On this site you'll find my videos, resource guides, publications, and a few search tools I've built, all free to use.
 
 I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow librarians and information specialists.
 

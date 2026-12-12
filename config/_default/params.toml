@@ -114,7 +114,7 @@ appointment_url = ""
 contact_links = [
 
   {icon = "orcid", icon_pack = "fab", name = "ORCID", link = "https://orcid.org/0000-0003-4345-3547"},
-  {icon = "github", icon_pack = "fab", name = "Github", link = "https://github.com/carrieprice78"},
+  {icon = "github", icon_pack = "fab", name = "GitHub", link = "https://github.com/carrieprice78"},
   {icon = "linkedin-in", icon_pack = "fab", name = "LinkedIn", link = "https://www.linkedin.com/in/carrieprice78/"},
   # {icon = "telegram", icon_pack = "fab", name = "Telegram Me", link = "https://telegram.me/@Telegram"},
   ]
