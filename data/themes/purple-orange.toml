@@ -7,7 +7,7 @@ primary = "#5e35b1"
 # Menu bar
 menu_primary = "#4527a0"
 menu_text = "#fff"
-menu_text_active = "#b34700"
+menu_text_active = "#ffb74d"
 menu_title = "#fff"
 
 # Home sections
