@@ -14,7 +14,9 @@ menu:
     weight: 90
 ---
 
-{{< youtube 4v5ZOY8xXVw >}}
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+<iframe style="position:absolute;top:0;left:0;width:100%;height:100%;" src="https://www.youtube.com/embed/4v5ZOY8xXVw" title="How I make my videos" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
 
 This video walks through how I make my videos. The written steps and tools are below, if you'd like to skim or come back to them.
 
