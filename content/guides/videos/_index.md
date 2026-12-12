@@ -14,3 +14,8 @@ menu:
     name: Videos
     weight: 1
 ---
+
+Free videos on searching for evidence and making research easier. Pick a module to start.
+
+- [PubMed Searching](/guides/videos/pubmed-searching/): 46 short videos on PubMed, grouped by topic
+- [How I Make My Videos](/guides/videos/making-videos/): how I plan, record, and publish my YouTube videos
