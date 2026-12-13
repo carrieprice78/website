@@ -57,19 +57,28 @@ I share my experience through instruction, webinars, and a YouTube channel. On t
 
 I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow librarians and information specialists.
 
+### Tools
 
+#### Requires a Claude account
 
-* [Bluesky](https://bsky.app/profile/carrieprice.bsky.social)
-* [Buy Me a Coffee](https://ko-fi.com/carrieprice78) 
-* [LinkedIn](https://www.linkedin.com/in/carrieprice78/)
-* [ORCID](https://orcid.org/0000-0003-4345-3547)
-* [PubMed Search Checker](https://claude.ai/public/artifacts/49a6bb2c-c48f-42e2-b057-1a2c97848e2d) -- requires a Claude account
-* [PRISMA-Search Auto-Reviewer](https://claude.ai/public/artifacts/db99313a-246a-4735-8d40-3ad6d31dd686) -- requires a Claude account
+* [PubMed Search Checker](https://claude.ai/public/artifacts/49a6bb2c-c48f-42e2-b057-1a2c97848e2d)
+* [PRISMA-Search Auto-Reviewer](https://claude.ai/public/artifacts/db99313a-246a-4735-8d40-3ad6d31dd686)
+* [Term Harvester](https://claude.ai/public/artifacts/635b083b-d0cc-4dfb-b3b5-9223ce61fc34)
+
+### Resources
+
 * [Resource Guides](https://carrieprice78.github.io/guides/)
-* [Term Harvester](https://claude.ai/public/artifacts/635b083b-d0cc-4dfb-b3b5-9223ce61fc34) -- requires a Claude account
 * [YouTube Channel](https://www.youtube.com/channel/UCMqAATLPshn8Znip6E3QMSw)
 
+### Connect
 
+* [LinkedIn](https://www.linkedin.com/in/carrieprice78/)
+* [ORCID](https://orcid.org/0000-0003-4345-3547)
+* [Bluesky](https://bsky.app/profile/carrieprice.bsky.social)
+
+### Support
+
+* [Buy Me a Coffee](https://ko-fi.com/carrieprice78)
 
 
 
