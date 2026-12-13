@@ -36,10 +36,9 @@ The resources listed here largely come from [this post from Eduflow.org](https:/
 The resources listed here largely come from [this post from Eduflow.org](https://www.eduflow.com/blog/the-ultimate-list-of-41-instructional-design-courses).
 
 * [Instructional Design for e-Learning](https://www.udemy.com/course/instructional-design-for-elearning/) provides an introduction and overview of ID
-* [Introduction to Instructional Design: Online Course Creation](https://www.udemy.com/course/introduction-to-instructional-design-and-creating-e-learning/) introduces you to pedagogy and subject matter experts
 * [Instructional Design Essentials: Models of ID](https://www.linkedin.com/learning/instructional-design-essentials-models-of-id-2) is a LinkedIn Learning course directed at the business world
 * [The IDOLS Courses Academy](https://www.idolcourses.com/academy) is a full training program built for instructional designers and online learning
-* [Introduction to Instructional Design](https://online-learning.harvard.edu/course/introduction-instructional-design) from the Harvard Extension School gives a broad overview to instructional design
+* [Introduction to Instructional Design](https://pll.harvard.edu/course/introduction-instructional-design) from the Harvard Extension School gives a broad overview to instructional design
 * [Instructional Design Certificate](https://www.isfet.org/courses/instructional-design-certificate) from the International Society for Educational Technology provides best practices along with templates and other helpful guides for course design
 * [Library Juice Academy](https://libraryjuiceacademy.com/) offers a number of classes in instructional design, assessment, and user experience
 

@@ -35,15 +35,13 @@ Since its launch in November 2000 Identifont has become the largest independent 
 * [Pics4Learning](http://www.pics4learning.com/)
 * [Pixabay](https://pixabay.com/)
 * [Unsplash](https://unsplash.com/)
-* [Wikimedia Commons](http://commons.wikimedia.org/)
+* [Wikimedia Commons](https://commons.wikimedia.org/)
 
 ### Image Editing
 
 * [Befunky](http://befunky.com/)
-* [DeviantArt](http://muro.deviantart.com/)
 * [Pixlr](http://pixlr.com/)
-* [Sumopaint](http://sumopaint.com/)
-* [Paint.net](https://www.getpaint.net/)
+* [Paint.net](https://paint.net/)
 
 
 

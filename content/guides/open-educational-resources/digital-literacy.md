@@ -21,7 +21,7 @@ This toolkit is intended to help you put the digital literacy framework from the
 Explore digital literacy articles and resources from EDUCAUSE, a community of information technology professionals that aims to support higher education.
 ### [Digital Tattoo from the University of British Columbia](https://digitaltattoo.ubc.ca/)
 The Digital Tattoo project is a student-led project creating cross-institutional resources and communities to explore digital identity. From the University of British Columbia.
-### [Observatory on Social Media (OSM) from Indiana University](http://osome.iuni.iu.edu/)
+### [Observatory on Social Media (OSM) from Indiana University](https://osome.iu.edu/)
 OSoME unites data scientists and journalists studying the role of media and technology in society, and curbing the spread of misinformation online and the manipulation of social media. They highlight tools, findings, publications, and resources.
 
 ## Information Literacy Resources

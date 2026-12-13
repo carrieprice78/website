@@ -31,11 +31,9 @@ weight: 5
 ### Academic Institutions
 
 * [Accessible Teaching form University of Maryland's Teaching and Learning Transformation Center](https://www.csun.edu/universal-design-center/basic-accessibility-evaluations-4-questions)
-* [Accessible Education from Council of Ontario Universities' Accessible Campus](https://accessiblecampus.ca/tools-resources/educators-tool-kit/introduction-accessible-education/)
-    * Includes the [Educator's Accessibility Toolkit](https://accessiblecampus.ca/tools-resources/educators-tool-kit/)
+* [Educator's Accesssibility Toolkit](https://accessate.net/index.php?P=FullImage&ID=999&RI=3436&FI=28)
 * [Four-Point Accessibility Evaluation from California State University Northbridge Universal Design Center](https://www.csun.edu/universal-design-center/basic-accessibility-evaluations-4-questions)
 * [Web Accessibility Criteria for Color Contrast from California State University Northbridge Universal Design Center](https://www.csun.edu/universal-design-center/web-accessibility-criteria-color-contrast)
-* [Creating Accessible Learning Environments from Vanderbilt University](https://cft.vanderbilt.edu/guides-sub-pages/creating-accessible-learning-environments/)
 
 ### Government Resources
 
@@ -70,12 +68,11 @@ Alternative text helps screen readers recognize and describe images used on webs
 * Enter accurate text that avoids terminology such as "image of..." or "link to...".* 
 * See [WebAIM's section on alternative text](https://webaim.org/techniques/alttext/).
 
-See more from the [University of Washington's Overview of Accessible Documents](https://www.washington.edu/accessibility/documents/) page.
 ### Word Documents
 
 * [Make your Word documents accessible to people with disabilities from Microsoft](https://support.microsoft.com/en-us/office/make-your-word-documents-accessible-to-people-with-disabilities-d9bf3683-87ac-47ea-b91a-78dcacb3c66d?redirectsourcepath=%252fen-us%252farticle%252fcreate-accessible-word-documents-4fbb34d6-264f-4315-98d1-e431019e6137&ui=en-us&rs=en-us&ad=us)
 * [Create Accessible Documents from Section508.gov](https://www.section508.gov/create/documents)
-* [Creating Accessible Documents in MS Word from University of Washington](https://www.washington.edu/accessibility/documents/word/)
+
 
 ### PDFs
 
@@ -94,19 +91,18 @@ See more from the [University of Washington's Overview of Accessible Documents](
 ## Apps for Assistive Education
 ### Apps for Reading
 
-* [Change Dyslexia - for Spanish speakers](https://www.changedyslexia.org/)
+* [Dytective - for Spanish speakers](https://www.changedyslexia.org/)
 * [iBooks](https://www.apple.com/ibooks/)
 * [Immersive Reader](https://www.onenote.com/learningtools)
-* [Overdrive](http://app.overdrive.com/)
-* [Read2Go](http://read2go.org/)
+* [Overdrive](https://www.overdrive.com/apps)
 * [vBookz](https://www.vbookz.com/)
 * [Voice Dream Reader](http://www.voicedream.com/)
 
 ### Apps for Low Vision or Blindness
 
-* [Braille Tutor](https://itunes.apple.com/us/app/braille-tutor-free/id878463116?mt=80)
-* [Be My Eyes](http://www.bemyeyes.org/)
-* [SuperVision + Magnifier](https://itunes.apple.com/us/app/supervision+-magnifier/id691435681?mt=8)
+* [Braille Tutor](https://apps.apple.com/us/app/braille-tutor/id878463116)
+* [Be My Eyes](https://www.bemyeyes.com/)
+* [SuperVision + Magnifier](https://apps.apple.com/us/app/supervision-magnifier/id691435681)
 
 
 

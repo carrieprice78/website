@@ -41,7 +41,6 @@ menu:
 * [Open Course Library](http://opencourselibrary.org/)
 * [Open Education Resources from the Library of Congress](https://www.loc.gov/education/)
 * [Open Michigan](https://open.umich.edu/)
-* [Open Scholarship Knowledge Base from OER Commons](https://www.oercommons.org/hubs/OSKB)
 * [OpenStax CNX](http://cnx.org/)
 * [Project CORA](https://www.projectcora.org/resources)
 
@@ -60,8 +59,6 @@ menu:
 * [EMCrit Project](https://emcrit.org/)
 * [Emergency Medicine Cases](https://emergencymedicinecases.com/about/foamed/)
 * [FOAMed on Reddit](https://www.reddit.com/r/Foamed/)
-* [FOAMed on Twitter](https://twitter.com/hashtag/foamed)
-* [International Fluid Academy](http://www.fluidacademy.org/member-resources.html)
 * [Life in the Fast Lane (LIFL)](https://litfl.com/)
 * [RebelEM](https://rebelem.com/)
 
