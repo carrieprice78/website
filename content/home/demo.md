@@ -59,7 +59,7 @@ I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow li
 
 ### Tools
 
-#### Requires a Claude account
+#### _Requires a Claude account_
 
 * [PubMed Search Checker](https://claude.ai/public/artifacts/49a6bb2c-c48f-42e2-b057-1a2c97848e2d)
 * [PRISMA-Search Auto-Reviewer](https://claude.ai/public/artifacts/db99313a-246a-4735-8d40-3ad6d31dd686)
