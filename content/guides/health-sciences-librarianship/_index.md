@@ -19,8 +19,8 @@ menu:
     name: Health Sciences Librarianship
     weight: 1
 ---
-
-I have been a clinical medical librarian and health sciences librarian since 2012. It is definitely a profession of lifelong learning. I want to share some resources that have helped me find my feet along the way, as well as some that look useful that I haven't had a chance to explore further. 
+ 
+I have been a medical librarian/information specialist since 2012. It is definitely a profession of lifelong learning. I want to share some resources that have helped me find my feet along the way, as well as some that look useful that I haven't had a chance to explore further. 
 
 Take all the opportunities you can: to volunteer in clinical settings; to round with doctors; to attend department/division meetings. Read as much as you can about the disciplines you're interested in.
 
@@ -34,9 +34,11 @@ Take all the opportunities you can: to volunteer in clinical settings; to round 
 
 ## Various Courses
 
+* [Carrie Price: Searching School [step-by-step playlist]](https://youtube.com/playlist?list=PLcZkkMRqDCelIm_NUxiAU2n3u_K8Bi3J9&si=89UTCx0X6QsYrrVX) 
+* [Carrie Price: Searching Skills [informal playlist]](https://youtube.com/playlist?list=PLcZkkMRqDCelGiWaYdyvb8sXAlI0ZKqMl&si=w2i4YH_W97ZQFRFu)
+* [Carrie Price: Literature Reviews [informal playlist]](https://youtube.com/playlist?list=PLcZkkMRqDCelRhIL6S36T6m8vHRqTVwBL&si=iwZ1TfvBzGq6ufHM)
 * [Classes and Webinars from NLM/NNLM](https://nnlm.gov/training)
 * [Clinical Terminology for International and U.S. Students from Coursera](https://www.coursera.org/learn/clinical-terminology)
-* [Consumer Health Information Specialization through MLA/NNLM](https://www.mlanet.org/page/chis)
 * [Design and Interpretation of Clinical Trials from Coursera](https://www.coursera.org/learn/clinical-trials)
 * [Evidence-Based Practice for the Medical Librarian from the School of Information and Library Science at UNC](https://sils.unc.edu/programs/ebm)
 * [Evidence-Based Practice for Medical Librarians from Strauss Health Sciences Library at U Colorado](https://library-cuanschutz.libguides.com/friendly.php?s=ebpml)
@@ -47,19 +49,19 @@ Take all the opportunities you can: to volunteer in clinical settings; to round 
 
 If you are going to be doing any type of systematic or expert reviews, then the collection of manuals and guidance below should make for very exciting weekend reading. In addition to engaging in continuing education and professional development around the systematic review process, make sure to be familiar with these seminal publications about the methodology.
 
+* Aloe, A. M., Dewidar, O., Hennessy, E. A., Pigott, T., Stewart, G., Welch, V., & Wilson, D. B. (2024). Campbell standards: modernizing Campbell’s methodologic expectations for Campbell Collaboration Intervention Reviews (MECCIR). Campbell Syst Rev. 2024; 20. https://journals.sagepub.com/doi/10.1002/cl2.1445 
 * [The Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)
   * Part 2, Chapter 4 addresses searching
-* [Methodological Expectations for Cochrane Intervention Reviews (MECIR) Manual](https://community.cochrane.org/mecir-manual)
+* [Methodological Expectations for Cochrane Intervention Reviews (MECIR) Manual](https://www.cochrane.org/authors/handbooks-and-manuals/mecir-manual)
   * Sections C24-C38 address searching
-* [The National Academies: "Finding What Works in Health Care: Standards for Systematic Reviews"](https://www.nap.edu/read/13059/chapter/1)
+* [The National Academies: "Finding What Works in Health Care: Standards for Systematic Reviews"](https://www.ncbi.nlm.nih.gov/books/NBK209518/)
   * Standards 2 and 3 are especially relevant to medical librarians
 * [JBI Manual for Evidence Synthesis](https://jbi-global-wiki.refined.site/space/MANUAL)
   * Sections 1.5 and all the chapters about different types of systematic reviews, depending on the research question/topic
+* Collaboration for Environmental Evidence. 2022. Guidelines and Standards for Evidence synthesis in Environmental Management. Version 5.1 (AS Pullin, GK Frampton, B Livoreil & G Petrokofsky, Eds) www.environmentalevidence.org/information-for-authors; https://environmentalevidence.org/information-for-authors/table-of-contents-page/ 
 * [Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)](http://www.prisma-statement.org/)
   * Note the PRISMA-S, the PRISMA-P, and the PRISMA-ScR extensions
-* European Network for Health Technology Assessment. (2019 Dec). Process of information retrieval for systematic reviews and health technology assessments on clinical effectiveness. https://www.eunethta.eu/wp-content/uploads/2020/01/EUnetHTA_Guideline_Information_Retrieval_v2-0.pdf 
-* Kugley, S., Wade, A., Thomas, J., Mahood, Q., Jørgensen, A. M. K., Hammerstrøm, K., & Sathe, N. (2016). Searching for studies: A guide to information retrieval for Campbell. Campbell Systematic Reviews. [https://doi.org/10.4073/cmg.2016.1](https://doi.org/10.4073/cmg.2016.1) from Campbell Methods Guides, also here: https://campbellcollaboration.org/images/Campbell_Methods_Guides_Information_Retrieval.pdf  
-
+* Kugley, S., Wade, A., Thomas, J., Mahood, Q., Jørgensen, A. M. K., Hammerstrøm, K., & Sathe, N. (2016). Searching for studies: A guide to information retrieval for Campbell. Campbell Systematic Reviews. [https://doi.org/10.4073/cmg.2016.1](https://doi.org/10.4073/cmg.2016.1) 
 
 
 ## Literature Review Methods
@@ -74,7 +76,6 @@ If you are a reference librarian who assists research teams with literature revi
 
 ## Health Literacy
 
-* [Health Literacy from the CDC](https://www.cdc.gov/healthliteracy/index.html)
 * [Institute for Healthcare Advancement](http://www.iha4health.org/)
 * [Health Literacy from the National Institutes of Health](https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/clear-communication/health-literacy)
 * [Health Literacy from MedlinePlus](https://medlineplus.gov/healthliteracy.html)
@@ -106,7 +107,7 @@ It's important to stay on top of trends and publications in librarianship, but a
 * [Feedly](https://feedly.com/) - a feed reader that can help you follow topics of itnerest
 * [Read by QxMD](https://qxmd.com/read-by-qxmd) - an app that allows you to follow research from PubMed and other sources
 * Set up search alerts in PubMed or other open databases
-* Set up table of contents alerts from journals that you follow and/or check out [JournalTOCs](http://www.journaltocs.ac.uk/)
+
 
 ## Reddit Communities
 
@@ -116,21 +117,11 @@ I found that occasionally browsing these subreddits was very helpful in my under
 * [Medical School /medicalschool](https://www.reddit.com/r/medicalschool/)
 * [Public Health /publichealth](https://www.reddit.com/r/publichealth/)
 
-## Twitter Tags
 
-It has been helpful for me to follow these hashtags, sometimes using [Tweetdeck](https://tweetdeck.twitter.com/) to hear about the latest research and controversy. See more about [Twitter for Higher Education](/guides/twitter/) and how it can help you network and share your research.
-
-* [#MedTwitter](https://twitter.com/hashtag/medtwitter)
-* [#FOAMed](https://twitter.com/hashtag/foamed)
-* [#MedEd](https://twitter.com/hashtag/meded)
-* [#medlibs](https://twitter.com/hashtag/medlibs)
-* [#UXLibs](https://twitter.com/hashtag/uxlibs)
-* [#datalibs](https://twitter.com/hashtag/datalibs)
-* [#AcademicTwitter](https://twitter.com/hashtag/academictwitter)
-* [#AcademicChatter](https://twitter.com/hashtag/academicchatter)
 
 ## YouTube
 
+* [Carrie Price (that's me!)](https://www.youtube.com/channel/UCMqAATLPshn8Znip6E3QMSw)
 * [CEBM Oxford](https://www.youtube.com/channel/UCier2CaQeEuW1JOBn67ECjg)
 * [Cochrane Training](https://www.youtube.com/channel/UCoWzvKR8RPHG07PPeqBiibA)
 * [NNLM Channel](https://www.youtube.com/c/NnlmGov)
