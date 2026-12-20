@@ -118,7 +118,6 @@ I found that occasionally browsing these subreddits was very helpful in my under
 * [Public Health /publichealth](https://www.reddit.com/r/publichealth/)
 
 
-
 ## YouTube
 
 * [Carrie Price (that's me!)](https://www.youtube.com/channel/UCMqAATLPshn8Znip6E3QMSw)
