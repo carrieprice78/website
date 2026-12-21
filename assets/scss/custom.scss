@@ -137,8 +137,11 @@ h1, h2, h3, h4, h5, h6 {
 .guide-card p {
   margin: 0;
   color: #1E1B2E;
+ 
 }
 
+ .guide-card .anchorjs-link { display: none; }
+ 
 @media (prefers-reduced-motion: reduce) {
   .guide-card { transition: none; }
   .guide-card:hover,
