@@ -1,6 +1,6 @@
 ---
 # Course title, summary, and position.
-linktitle: Publishing and Open Access
+linktitle: Open Access Publishing
 summary: Resources for authors.
 weight: 70
 
@@ -37,19 +37,6 @@ menu:
 
 
 
-## Free Apps for Clinical Care
 
 
-* [AHRQ ePSS](https://epss.ahrq.gov/) (USPSTF recommendations)
-* [American College of Physicians (ACP) Clinical Practice Guidelines and Recommendations](https://www.acponline.org/clinical-information/guidelines)
-* [ASCVD Risk Estimator](http://tools.acc.org/ASCVD-Risk-Estimator-Plus/) (by the American College of Cardiology)
-* [Calculate by QxMD](https://qxmd.com/calculate-by-qxmd) (medical calculators and screening tools)
-* [CDC Vaccine Schedules](https://www.cdc.gov/vaccines/schedules/index.html)
-* [Epocrates](http://www.epocrates.com/) (drug reference)
-* [Medscape](https://www.medscape.com/) (medical news, education, and clinical reference)
-* [Read by QxMD](https://qxmd.com/read-by-qxmd) (articles, research)
-
-
-
-
-<sub>The content on some of these guides was originally created for the Welch Medical Library Research Guides at Johns Hopkins University.</sub>
+>

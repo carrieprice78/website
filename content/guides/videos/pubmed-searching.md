@@ -76,12 +76,13 @@ Short videos showing how to use PubMed, the National Library of Medicine's platf
 - [Create a PubMed Alert for a Journal's Table of Contents](https://youtu.be/SaCxBEhRa-I)
 - [Use the NLM Catalog to Find Journals In Your Subject Area](https://youtu.be/g6gDvqL_MkM)
 - [Use PubReMiner for Word Frequency Analysis and More](https://youtu.be/DuWbeupmm2U)
+- [Make Links in Excel for PubMed or Other Bibliographic Records](https://youtu.be/i-0pxXYLE68)
 
 ### Tools Built for PubMed by Others
 
 - [PubData2XL](https://youtu.be/m0XRxDcag6I)
 - [Pairwise PubMed Generator](https://youtu.be/32i0SO0LwPI)
-- [Make Links in Excel for PubMed or Other Bibliographic Records](https://youtu.be/i-0pxXYLE68)
+
 
 ### Translating and reporting
 
