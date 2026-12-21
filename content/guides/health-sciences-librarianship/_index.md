@@ -85,7 +85,7 @@ Heading into a systematic or other expert review? The manuals and guidance below
 
 
 ### A Systematic Review Bibliography
-<p>This [bibliography](https://codeberg.org/carrieprice/essential-searching-skills/src/branch/main/bibliography.md) was assembled by Carrie Price, MLS, David Farris, MSIS, and Rachael Lebo, MLS for a continuing education course. It changes periodically.</p>
+This [bibliography](https://codeberg.org/carrieprice/essential-searching-skills/src/branch/main/bibliography.md) was assembled by Carrie Price, MLS, David Farris, MSIS, and Rachael Lebo, MLS for a continuing education course. It changes periodically.
 
 
 
