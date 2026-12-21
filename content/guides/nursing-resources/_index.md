@@ -6,7 +6,9 @@ weight: 50
 
 # Page metadata.
 title: Nursing Resources
-draft: false  # Is this a draft? true/false
+draft: true
+cascade:
+  draft: true
 toc: true  # Show table of contents? true/false
 type: docs  # Do not modify.
 date: 2022-06-01

@@ -75,3 +75,72 @@ h1, h2, h3, h4, h5, h6 {
   font-family: 'Lora', Georgia, serif;
   font-weight: 700;
 }
+
+/* Guide landing page cards */
+.guide-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.guide-card {
+  position: relative;
+  background: #F7F4FB;
+  border: 1px solid #D9D0EC;
+  border-top: 4px solid #F57C00;
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.guide-card:hover,
+.guide-card:focus-within {
+  box-shadow: 0 4px 14px rgba(69, 39, 160, 0.18);
+  transform: translateY(-2px);
+}
+
+.guide-card:focus-within {
+  outline: 3px solid #4527A0;
+  outline-offset: 2px;
+}
+
+.guide-card .step {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4527A0;
+  margin-bottom: 0.25rem;
+}
+
+.guide-card h2 {
+  font-size: 1.25rem;
+  margin: 0 0 0.4rem;
+  padding: 0;
+  border: 0;
+}
+
+.guide-card h2 a {
+  color: #4527A0;
+  text-decoration: none;
+}
+
+/* Makes the whole card clickable through its one link */
+.guide-card h2 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.guide-card p {
+  margin: 0;
+  color: #1E1B2E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .guide-card { transition: none; }
+  .guide-card:hover,
+  .guide-card:focus-within { transform: none; }
+}

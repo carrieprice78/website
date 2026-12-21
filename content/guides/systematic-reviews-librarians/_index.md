@@ -6,7 +6,7 @@ weight: 105
 
 # Page metadata.
 title: Systematic Reviews for Librarians
-draft: false  # Is this a draft? true/false
+draft:  true  # Is this a draft? true/false
 toc: true  # Show table of contents? true/false
 type: 2023-02-20
 
@@ -41,7 +41,7 @@ menu:
 
 
 ## A Bibliography
-<p>This bibliography was assembled by Carrie Price, MLS, David Farris, MSIS, and Rachael Lebo, MLS.</p>
+<p>This [bibliography](https://codeberg.org/carrieprice/essential-searching-skills/src/branch/main/bibliography.md) was assembled by Carrie Price, MLS, David Farris, MSIS, and Rachael Lebo, MLS for a continuing education course. It changes periodically.</p>
 
 ### Authorship
 - COPE. (2022). *Authorship and contributorship.* Committee on Publication Ethics. https://publicationethics.org/authorship
