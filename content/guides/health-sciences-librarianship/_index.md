@@ -9,7 +9,7 @@ title: Health Sciences Librarianship
 draft: false  # Is this a draft? true/false
 toc: true  # Show table of contents? true/false
 type: docs  # Do not modify.
-date: 2023-08-12
+date: 2026-12-20
 
 # Add menu entry to sidebar.
 # - name: Declare this menu item as a parent with ID `name`.
@@ -47,7 +47,9 @@ Take all the opportunities you can: to volunteer in clinical settings; to round 
 
 ## Systematic Reviews
 
-If you are going to be doing any type of systematic or expert reviews, then the collection of manuals and guidance below should make for very exciting weekend reading. In addition to engaging in continuing education and professional development around the systematic review process, make sure to be familiar with these seminal publications about the methodology.
+Planning a review or building a search? My [systematic reviews guide](/guides/systematic-reviews/) walks through the steps, and the [search tools page](/guides/systematic-reviews/search-tools/) collects free tools for building, checking, and translating searches.
+
+Heading into a systematic or other expert review? The manuals and guidance below make for some very exciting weekend reading. Pair them with continuing education on the review process, and get to know these foundational publications on the methodology.
 
 * Aloe, A. M., Dewidar, O., Hennessy, E. A., Pigott, T., Stewart, G., Welch, V., & Wilson, D. B. (2024). Campbell standards: modernizing Campbell’s methodologic expectations for Campbell Collaboration Intervention Reviews (MECCIR). Campbell Syst Rev. 2024; 20. https://journals.sagepub.com/doi/10.1002/cl2.1445 
 * [The Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)
@@ -62,6 +64,29 @@ If you are going to be doing any type of systematic or expert reviews, then the 
 * [Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA)](http://www.prisma-statement.org/)
   * Note the PRISMA-S, the PRISMA-P, and the PRISMA-ScR extensions
 * Kugley, S., Wade, A., Thomas, J., Mahood, Q., Jørgensen, A. M. K., Hammerstrøm, K., & Sathe, N. (2016). Searching for studies: A guide to information retrieval for Campbell. Campbell Systematic Reviews. [https://doi.org/10.4073/cmg.2016.1](https://doi.org/10.4073/cmg.2016.1) 
+
+## Systematic Reviews for Librarians 
+### Training and Reading for Systematic Reviews
+- [Bernard Becker Medical Library Designing Search Strategies for Systematic Reviews Librarian Workshop](https://beckerguides.wustl.edu/SRClassRegistration)
+- [Campbell Collaboration Systematic Reviews and Meta-Analyses](https://oli.cmu.edu/courses/systematic-reviews-and-meta-analysis-o-f/)
+- [Cochrane Training](https://training.cochrane.org/learning-events/learning-live)
+- [GRADE Training](https://www.gradeworkinggroup.org/)
+- [JBI Comprehensive Systematic Review Training Program](https://jbi.global/education/systematic-review-training)
+- [Johns Hopkins University Introduction to Systematic Review and Meta-Analysis](https://www.coursera.org/learn/systematic-review)
+- [Medical Library Association SRSS Level 1 Learning Pathway -- offerings rotate, check MEDLIB-ED](https://www.medlib-ed.org/)
+- [Ryerson University Advanced research skills: Conducting literature and systematic reviews on Pressbooks](https://pressbooks.library.torontomu.ca/graduatereviews/)
+- [Temple University's Systematic Review & Other Review Types Guide](https://guides.temple.edu/c.php?g=78618&p=2673529)
+- [Systematic Review Librarian](https://systematicreviewlibrarian.com/what-is-a-systematic-review/)
+- [University of Michigan Library Systematic Reviews Workshop](https://www.lib.umich.edu/research-and-scholarship/library-workshops-and-credit-courses/systematic-reviews-workshop)
+- [University of Minnesota Libraries Evidence Synthesis Institute](https://www.lib.umn.edu/about/evidence-synthesis-institute)
+  * [Evidence Synthesis Institute on Pressbooks](https://pressbooks.umn.edu/evidencesynthesisinstitute/front-matter/about/)
+- [University of York YHEC](https://yhec.co.uk/training/)
+- [The University of Sheffield Systematic Approaches to Searching for Evidence](https://www.sheffield.ac.uk/scharr/short-courses/systematic-approaches-searching-evidence-online-july-2023)
+
+
+### A Systematic Review Bibliography
+<p>This [bibliography](https://codeberg.org/carrieprice/essential-searching-skills/src/branch/main/bibliography.md) was assembled by Carrie Price, MLS, David Farris, MSIS, and Rachael Lebo, MLS for a continuing education course. It changes periodically.</p>
+
 
 
 ## Literature Review Methods
