@@ -20,19 +20,36 @@ menu:
     weight: 1
 ---
 
-Please note that none of my posted searches have been validated. They are for you to use and adapt.
+
 
 ## Search Tools
-* [2Dsearch](https://app.2dsearch.com/): 2Dsearch is a radical alternative to conventional 'advanced search'. Instead of entering Boolean strings into one-dimensional search boxes, queries are formulated by combining objects on a two-dimensional canvas. This eliminates syntax errors, makes the query semantics more transparent, and offers a more effective way to optimize, save and share search strategies.
-* [Medrxivr](https://mcguinlu.shinyapps.io/medrxivr/): Medxrivr allows you to perform advanced search and batch export in Medrxiv. Documentation available at [Github](https://mcguinlu.github.io/medrxivr/index.html).
-* [MeSH Browser](https://meshb.nlm.nih.gov/): MeSH Browser shows you your preferred MeSH term, its permitted subheadings, related concepts, and tree structure.
-* [MeSH on Demand](https://meshb-prev.nlm.nih.gov/MeSHonDemand): MeSH on Demand allows users to enter text from a paragraph or abstract and return related MeSH terms.
-* [PubReMiner](https://hgserver2.amc.nl/cgi-bin/miner/miner2.cgi): PubReMiner will query PubMed with your specified search query, get all abstracts and generate frequency tables.
-* [PubVenn](https://pubvenn.appspot.com/): PubVenn enables you to explore PubMed using venn diagrams.
 
-## Search Translating Tools
-* [MEDLINE Transpose](https://medlinetranspose.github.io/): MEDLINE Transpose was developed to mitigate a common problem among information specialists: converting search syntax between PubMed and Ovid MEDLINE interfaces.
-* [Polyglot Search via SR Accelerator](http://sr-accelerator.com/#/polyglot): The IEBH SR-Accelerator is a suite of tools to speed up steps in the Systematic Review (SR) process. It is freely available for anyone in the world to use. Simply register below with your name and email address. The SRA is a modular design which means the tools can be incorporated into existing SR workflows and combined with other automation tools.
+Looking for tools to build, check, or translate your searches? See my [search tools page](/guides/systematic-reviews/search-tools/).
 
+## Contents
 
-<sub>The content of this guide was originally created by me for the Welch Medical Library Search Filters Internal Guide at Johns Hopkins University.</sub>
+### Populations
+
+- [Aged](/guides/search-filters/aged/): existing filters and a search builder for older adults, with controlled vocabulary for PubMed, Embase, Cochrane, and CINAHL, plus keywords.
+- [Children](/guides/search-filters/children/): existing filters, controlled vocabulary across the same databases, and keywords.
+- [Race and Ethnicity](/guides/search-filters/race-ethnicity/): existing filters and a bibliography.
+
+### Specialties and care settings
+
+- [Critical Care](/guides/search-filters/critical-care/): controlled vocabulary for PubMed, Embase, Cochrane, and CINAHL, plus keywords.
+- [Early Mobility](/guides/search-filters/early-mobility/): a search builder with PubMed MeSH terms and keywords.
+- [Emergency Medicine](/guides/search-filters/emergency-medicine/): a search builder for the emergency department, with PubMed, Embase, and Cochrane vocabulary.
+- [Occupational Therapy](/guides/search-filters/occupational-therapy/): a search builder with PubMed MeSH terms and keywords.
+- [Physical Therapy](/guides/search-filters/physical-therapy/): a search builder with PubMed MeSH terms and keywords.
+- [Speech-Language Pathology](/guides/search-filters/speech-language-pathology/): a search builder with PubMed MeSH terms and keywords.
+
+### Topics and places
+
+- [Coronavirus](/guides/search-filters/coronavirus/): search builders for COVID-19 and for coronaviruses more broadly.
+- [Geography and LMICs](/guides/search-filters/geography-and-lmics/): existing filters, including the Cochrane filter for low- and middle-income countries.
+
+### Methods and databases
+
+- [Database-Specific Searches](/guides/search-filters/database-specific/): PubMed subject filters and expert searches for the Ovid platform.
+- [Methodological Filters](/guides/search-filters/methodological-filters/): existing filters for different yptes of research.
+- [Tests and Measures](/guides/search-filters/tests-measures/): PubMed controlled vocabulary and keywords for finding tests, scales, and instruments.

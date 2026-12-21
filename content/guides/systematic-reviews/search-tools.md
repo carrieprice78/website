@@ -3,7 +3,7 @@ title: Search Tools
 linktitle: Search Tools
 toc: true
 type: docs
-date: 2022-06-03
+date: 2026-12-20
 draft: false
 menu:
   systematic-reviews:
@@ -24,11 +24,13 @@ The following tools will aid in creating a sensitive search that includes the ty
 ## Search Tools
 
 - [2Dsearch](https://app.2dsearch.com/): an alternative to conventional advanced search. You build queries by combining objects on a two-dimensional canvas instead of typing Boolean strings.
+- [medrxivr](https://mcguinlu.shinyapps.io/medrxivr/): advanced search and batch export for medRxiv. Documentation is on [GitHub](https://mcguinlu.github.io/medrxivr/index.html).
 - [Medsyntax](https://www.medsyntax.org/): a free, open-source tool that turns a search's terms, Boolean operators, and brackets into a visual, editable layout, so you can see the structure of your query and catch errors as you build it.
+- [MeSH Browser](https://meshb.nlm.nih.gov/): shows your preferred MeSH term, its permitted subheadings, related concepts, and tree structure.
 - [MeSH on Demand](https://meshb.nlm.nih.gov/MeSHonDemand): identifies MeSH terms in text you submit, and lists similar PubMed articles.
+- [Pairwise PubMed Search Generator](https://pairwise-pubmed.streamlit.app/): give it two lists of terms and it writes every pairwise combination as a PubMed search string.
 - [PubReMiner](https://hgserver2.amc.nl/cgi-bin/miner/miner2.cgi): runs your PubMed query and builds frequency tables of the words, journals, and authors in the results.
 - [Yale MeSH Analyzer](https://mesh.med.yale.edu/): paste in PMIDs to see a grid of how the articles are indexed, which helps pinpoint problems in your strategy.
-- [Pairwise PubMed Search Generator](https://pairwise-pubmed.streamlit.app/): give it two lists of terms and it writes every pairwise combination as a PubMed search string.
 
 ## Search Translation
 
