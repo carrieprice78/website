@@ -51,9 +51,9 @@ subtitle = ""
  css_class = ""
 +++
 
-I'm a librarian and information specialist who specializes in searching for evidence, mostly for systematic reviews, in medicine and toxicology. My professional passion is systematic review searching, and I care a lot about making searches comprehensive, transparent, and reproducible.
+I'm a librarian and evidence synthesis specialist working in medicine and toxicology. I support the review process from start to finish, from shaping the question and choosing the right review type to searching, assessing the evidence, and reporting it. Searching is my professional passion, and I care a lot about making searches comprehensive, transparent, and reproducible.
 
-I share my experience through instruction, webinars, and a YouTube channel. On this site you'll find my videos, resource guides, publications, and a few search tools I've built, all free to use.
+I love teaching this work. On this site you'll find my videos, resource guides, publications, and a few search tools I've built, all free to use.
 
 I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow librarians and information specialists.
 
@@ -79,7 +79,6 @@ I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow li
 ### Support
 
 * [Buy Me a Coffee](https://ko-fi.com/carrieprice78)
-
 
 
 
