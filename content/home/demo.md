@@ -65,6 +65,10 @@ I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow li
 * [PRISMA-Search Auto-Reviewer](https://claude.ai/public/artifacts/db99313a-246a-4735-8d40-3ad6d31dd686)
 * [Term Harvester](https://claude.ai/public/artifacts/635b083b-d0cc-4dfb-b3b5-9223ce61fc34)
 
+#### _Requires a Gemini/Google account_
+
+* [PRISMA-Search Auto-Reviewer](https://share.gemini.google/DWaDRGBXujrK)
+
 ### Resources
 
 * [Resource Guides](https://carrieprice78.github.io/guides/)
