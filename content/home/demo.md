@@ -61,13 +61,15 @@ I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow li
 
 #### _Requires a Claude account_
 
-* [PubMed Search Checker](https://claude.ai/public/artifacts/49a6bb2c-c48f-42e2-b057-1a2c97848e2d)
-* [PRISMA-Search Auto-Reviewer](https://claude.ai/public/artifacts/db99313a-246a-4735-8d40-3ad6d31dd686)
-* [Term Harvester](https://claude.ai/public/artifacts/635b083b-d0cc-4dfb-b3b5-9223ce61fc34)
+* [Claude PubMed Search Checker](https://claude.ai/public/artifacts/49a6bb2c-c48f-42e2-b057-1a2c97848e2d)
+* [Claude PRISMA-Search Auto-Reviewer](https://claude.ai/public/artifacts/db99313a-246a-4735-8d40-3ad6d31dd686)
+* [Claude Term Harvester](https://claude.ai/public/artifacts/635b083b-d0cc-4dfb-b3b5-9223ce61fc34)
 
 #### _Requires a Gemini/Google account_
 
-* [PRISMA-Search Auto-Reviewer](https://share.gemini.google/DWaDRGBXujrK)
+* [Gemini PubMed Search Checker](https://share.gemini.google/dC3LhJqtAKA6)
+* [Gemini PRISMA-Search Auto-Reviewer](https://share.gemini.google/DWaDRGBXujrK)
+* [Gemini Term Harvester](https://share.gemini.google/XVqjPr6iEiHm)
 
 ### Resources
 
