@@ -69,6 +69,7 @@ I reserve Peer Review of Electronic Search Strategies (PRESS) work for fellow li
 
 * [Gemini PubMed Search Checker](https://share.gemini.google/dC3LhJqtAKA6)
 * [Gemini PRISMA-Search Auto-Reviewer](https://share.gemini.google/DWaDRGBXujrK)
+* [Gemini Spot the Search Bug](https://share.gemini.google/ATqWv2ueFPVx)
 * [Gemini Term Harvester](https://share.gemini.google/XVqjPr6iEiHm)
 
 ### Resources
